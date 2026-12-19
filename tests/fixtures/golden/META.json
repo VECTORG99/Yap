@@ -1,0 +1,6 @@
+{
+ "generado_por": "tests/generate_golden.py v1",
+ "commit": "83bb2a5a90c368500e7bdf8cf9d4c9640032a82f",
+ "python": "3.15.2",
+ "nota": "Fixtures dorados Fase 0 (issue #21). El verificador Rust compara floats con la tolerancia declarada en cada archivo."
+}

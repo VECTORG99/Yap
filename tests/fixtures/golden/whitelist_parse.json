@@ -1,0 +1,33 @@
+{
+ "domain": "whitelist_parse",
+ "version": 1,
+ "cases": [
+  {
+   "tipo": "apps",
+   "contenido": "# comentario inicial\n\nFirefox:firefox,firefox-esr\nEditor:micro\nSuite:libreoffice,soffice,ooffice\n   \n# otro comentario\n",
+   "expect": {
+    "firefox": [
+     "firefox",
+     "firefox-esr"
+    ],
+    "editor": [
+     "micro"
+    ],
+    "suite": [
+     "libreoffice",
+     "soffice",
+     "ooffice"
+    ]
+   }
+  },
+  {
+   "tipo": "dominios",
+   "contenido": "# dominios\nes.wikipedia.org\nwww.example.com\nEDUCA.CL\n",
+   "expect": [
+    "es.wikipedia.org",
+    "www.example.com",
+    "educa.cl"
+   ]
+  }
+ ]
+}

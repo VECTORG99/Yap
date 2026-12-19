@@ -1,0 +1,466 @@
+{
+ "domain": "adaptive",
+ "version": 1,
+ "cases": [
+  {
+   "nombre": "vacio",
+   "historial": [],
+   "dificultad_actual": null,
+   "nivel_perfil": null,
+   "expect": {
+    "nuevo": "normal",
+    "cambio": false,
+    "accion": "mantener",
+    "secuencia": "",
+    "anuncio": null,
+    "repaso": false
+   }
+  },
+  {
+   "nombre": "un_aprobado",
+   "historial": [
+    {
+     "resultado": "aprobado",
+     "pistas_usadas": 0
+    }
+   ],
+   "dificultad_actual": "facil",
+   "nivel_perfil": null,
+   "expect": {
+    "nuevo": "facil",
+    "cambio": false,
+    "accion": "mantener",
+    "secuencia": "✓",
+    "anuncio": null,
+    "repaso": false
+   }
+  },
+  {
+   "nombre": "tres_aprob_sin_pistas",
+   "historial": [
+    {
+     "resultado": "aprobado",
+     "pistas_usadas": 0
+    },
+    {
+     "resultado": "aprobado",
+     "pistas_usadas": 0
+    },
+    {
+     "resultado": "aprobado",
+     "pistas_usadas": 0
+    }
+   ],
+   "dificultad_actual": "facil",
+   "nivel_perfil": null,
+   "expect": {
+    "nuevo": "normal",
+    "cambio": true,
+    "accion": "subir",
+    "secuencia": "✓✓✓",
+    "anuncio": "Vamos a subir el nivel un poco 🚀 (ahora: normal)",
+    "repaso": false
+   }
+  },
+  {
+   "nombre": "tres_aprob_con_pista_al_final",
+   "historial": [
+    {
+     "resultado": "aprobado",
+     "pistas_usadas": 0
+    },
+    {
+     "resultado": "aprobado",
+     "pistas_usadas": 0
+    },
+    {
+     "resultado": "aprobado",
+     "pistas_usadas": 1
+    }
+   ],
+   "dificultad_actual": "facil",
+   "nivel_perfil": null,
+   "expect": {
+    "nuevo": "facil",
+    "cambio": false,
+    "accion": "mantener",
+    "secuencia": "✓✓✓",
+    "anuncio": null,
+    "repaso": false
+   }
+  },
+  {
+   "nombre": "cuatro_aprob_sin_pistas",
+   "historial": [
+    {
+     "resultado": "aprobado",
+     "pistas_usadas": 0
+    },
+    {
+     "resultado": "aprobado",
+     "pistas_usadas": 0
+    },
+    {
+     "resultado": "aprobado",
+     "pistas_usadas": 0
+    },
+    {
+     "resultado": "aprobado",
+     "pistas_usadas": 0
+    }
+   ],
+   "dificultad_actual": "normal",
+   "nivel_perfil": null,
+   "expect": {
+    "nuevo": "desafiante",
+    "cambio": true,
+    "accion": "subir",
+    "secuencia": "✓✓✓✓",
+    "anuncio": "Vamos a subir el nivel un poco 🚀 (ahora: desafiante)",
+    "repaso": false
+   }
+  },
+  {
+   "nombre": "dos_reprob",
+   "historial": [
+    {
+     "resultado": "reprobado",
+     "pistas_usadas": 0
+    },
+    {
+     "resultado": "reprobado",
+     "pistas_usadas": 0
+    }
+   ],
+   "dificultad_actual": "normal",
+   "nivel_perfil": null,
+   "expect": {
+    "nuevo": "facil",
+    "cambio": true,
+    "accion": "bajar",
+    "secuencia": "✗✗",
+    "anuncio": "Bajaremos el nivel para repasar los conceptos y volver con mas fuerza 💪 (ahora: facil)",
+    "repaso": false
+   }
+  },
+  {
+   "nombre": "dos_reprob_en_minimo",
+   "historial": [
+    {
+     "resultado": "reprobado",
+     "pistas_usadas": 0
+    },
+    {
+     "resultado": "reprobado",
+     "pistas_usadas": 0
+    }
+   ],
+   "dificultad_actual": "facil",
+   "nivel_perfil": null,
+   "expect": {
+    "nuevo": "facil",
+    "cambio": false,
+    "accion": "bajar",
+    "secuencia": "✗✗",
+    "anuncio": "Estas en el nivel basico; ofreceremos contenido de repaso para consolidar (facil).",
+    "repaso": true
+   }
+  },
+  {
+   "nombre": "tres_reprob_en_maximo",
+   "historial": [
+    {
+     "resultado": "reprobado",
+     "pistas_usadas": 0
+    },
+    {
+     "resultado": "reprobado",
+     "pistas_usadas": 0
+    },
+    {
+     "resultado": "reprobado",
+     "pistas_usadas": 0
+    }
+   ],
+   "dificultad_actual": "desafiante",
+   "nivel_perfil": null,
+   "expect": {
+    "nuevo": "normal",
+    "cambio": true,
+    "accion": "bajar",
+    "secuencia": "✗✗✗",
+    "anuncio": "Bajaremos el nivel para repasar los conceptos y volver con mas fuerza 💪 (ahora: normal)",
+    "repaso": false
+   }
+  },
+  {
+   "nombre": "mixto_ar_arr",
+   "historial": [
+    {
+     "resultado": "aprobado",
+     "pistas_usadas": 0
+    },
+    {
+     "resultado": "reprobado",
+     "pistas_usadas": 0
+    },
+    {
+     "resultado": "reprobado",
+     "pistas_usadas": 0
+    }
+   ],
+   "dificultad_actual": "normal",
+   "nivel_perfil": null,
+   "expect": {
+    "nuevo": "facil",
+    "cambio": true,
+    "accion": "bajar",
+    "secuencia": "✓✗✗",
+    "anuncio": "Bajaremos el nivel para repasar los conceptos y volver con mas fuerza 💪 (ahora: facil)",
+    "repaso": false
+   }
+  },
+  {
+   "nombre": "historial_con_ruido",
+   "historial": [
+    {
+     "foo": 1
+    },
+    {
+     "resultado": "x"
+    },
+    {
+     "resultado": "reprobado",
+     "pistas_usadas": "2"
+    },
+    {
+     "resultado": "reprobado"
+    }
+   ],
+   "dificultad_actual": "normal",
+   "nivel_perfil": null,
+   "expect": {
+    "nuevo": "facil",
+    "cambio": true,
+    "accion": "bajar",
+    "secuencia": "✗✗",
+    "anuncio": "Bajaremos el nivel para repasar los conceptos y volver con mas fuerza 💪 (ahora: facil)",
+    "repaso": false
+   }
+  },
+  {
+   "nombre": "sin_dificultad_perfil_basico",
+   "historial": [
+    {
+     "resultado": "aprobado",
+     "pistas_usadas": 0
+    },
+    {
+     "resultado": "aprobado",
+     "pistas_usadas": 0
+    },
+    {
+     "resultado": "aprobado",
+     "pistas_usadas": 0
+    }
+   ],
+   "dificultad_actual": null,
+   "nivel_perfil": "basico",
+   "expect": {
+    "nuevo": "normal",
+    "cambio": true,
+    "accion": "subir",
+    "secuencia": "✓✓✓",
+    "anuncio": "Vamos a subir el nivel un poco 🚀 (ahora: normal)",
+    "repaso": false
+   }
+  },
+  {
+   "nombre": "sin_dificultad_perfil_avanzado",
+   "historial": [],
+   "dificultad_actual": null,
+   "nivel_perfil": "avanzado",
+   "expect": {
+    "nuevo": "desafiante",
+    "cambio": false,
+    "accion": "mantener",
+    "secuencia": "",
+    "anuncio": null,
+    "repaso": false
+   }
+  },
+  {
+   "nombre": "variante_facil",
+   "actividad": {
+    "enunciado": "base",
+    "criterios_evaluacion": [
+     "c0"
+    ],
+    "variantes": {
+     "facil": {
+      "enunciado": "fácil",
+      "pista": "p"
+     },
+     "desafiante": {
+      "enunciado": "difícil"
+     }
+    }
+   },
+   "nivel": "facil",
+   "expect": {
+    "enunciado": "fácil",
+    "criterios_evaluacion": [
+     "c0"
+    ],
+    "variantes": {
+     "facil": {
+      "enunciado": "fácil",
+      "pista": "p"
+     },
+     "desafiante": {
+      "enunciado": "difícil"
+     }
+    },
+    "pista": "p",
+    "variante_nivel": "facil"
+   }
+  },
+  {
+   "nombre": "variante_normal",
+   "actividad": {
+    "enunciado": "base",
+    "criterios_evaluacion": [
+     "c0"
+    ],
+    "variantes": {
+     "facil": {
+      "enunciado": "fácil",
+      "pista": "p"
+     },
+     "desafiante": {
+      "enunciado": "difícil"
+     }
+    }
+   },
+   "nivel": "normal",
+   "expect": {
+    "enunciado": "base",
+    "criterios_evaluacion": [
+     "c0"
+    ],
+    "variantes": {
+     "facil": {
+      "enunciado": "fácil",
+      "pista": "p"
+     },
+     "desafiante": {
+      "enunciado": "difícil"
+     }
+    }
+   }
+  },
+  {
+   "nombre": "variante_desafiante",
+   "actividad": {
+    "enunciado": "base",
+    "criterios_evaluacion": [
+     "c0"
+    ],
+    "variantes": {
+     "facil": {
+      "enunciado": "fácil",
+      "pista": "p"
+     },
+     "desafiante": {
+      "enunciado": "difícil"
+     }
+    }
+   },
+   "nivel": "desafiante",
+   "expect": {
+    "enunciado": "difícil",
+    "criterios_evaluacion": [
+     "c0"
+    ],
+    "variantes": {
+     "facil": {
+      "enunciado": "fácil",
+      "pista": "p"
+     },
+     "desafiante": {
+      "enunciado": "difícil"
+     }
+    },
+    "variante_nivel": "desafiante"
+   }
+  },
+  {
+   "nombre": "variante_inexistente",
+   "actividad": {
+    "enunciado": "base",
+    "criterios_evaluacion": [
+     "c0"
+    ],
+    "variantes": {
+     "facil": {
+      "enunciado": "fácil",
+      "pista": "p"
+     },
+     "desafiante": {
+      "enunciado": "difícil"
+     }
+    }
+   },
+   "nivel": "inexistente",
+   "expect": {
+    "enunciado": "base",
+    "criterios_evaluacion": [
+     "c0"
+    ],
+    "variantes": {
+     "facil": {
+      "enunciado": "fácil",
+      "pista": "p"
+     },
+     "desafiante": {
+      "enunciado": "difícil"
+     }
+    }
+   }
+  },
+  {
+   "nombre": "variante_None",
+   "actividad": {
+    "enunciado": "base",
+    "criterios_evaluacion": [
+     "c0"
+    ],
+    "variantes": {
+     "facil": {
+      "enunciado": "fácil",
+      "pista": "p"
+     },
+     "desafiante": {
+      "enunciado": "difícil"
+     }
+    }
+   },
+   "nivel": null,
+   "expect": {
+    "enunciado": "base",
+    "criterios_evaluacion": [
+     "c0"
+    ],
+    "variantes": {
+     "facil": {
+      "enunciado": "fácil",
+      "pista": "p"
+     },
+     "desafiante": {
+      "enunciado": "difícil"
+     }
+    }
+   }
+  }
+ ]
+}

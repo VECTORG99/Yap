@@ -1,0 +1,469 @@
+{
+ "domain": "eval_exacta",
+ "version": 1,
+ "cases": [
+  {
+   "ejercicio": {
+    "id": "E1",
+    "tipo": "completar",
+    "validacion": "exacta",
+    "solucion": "hola mundo",
+    "criterios": [
+     "c1"
+    ]
+   },
+   "respuesta": "hola mundo",
+   "expect": {
+    "aprobado": true,
+    "puntaje": 100,
+    "criterios_cumplidos": [
+     "c1"
+    ],
+    "criterios_fallidos": [],
+    "error": false,
+    "parseado": true
+   }
+  },
+  {
+   "ejercicio": {
+    "id": "E1",
+    "tipo": "completar",
+    "validacion": "exacta",
+    "solucion": "hola mundo",
+    "criterios": [
+     "c1"
+    ]
+   },
+   "respuesta": "Hola Mundo",
+   "expect": {
+    "aprobado": true,
+    "puntaje": 100,
+    "criterios_cumplidos": [
+     "c1"
+    ],
+    "criterios_fallidos": [],
+    "error": false,
+    "parseado": true
+   }
+  },
+  {
+   "ejercicio": {
+    "id": "E1",
+    "tipo": "completar",
+    "validacion": "exacta",
+    "solucion": "hola mundo",
+    "criterios": [
+     "c1"
+    ]
+   },
+   "respuesta": "hola  mundo",
+   "expect": {
+    "aprobado": true,
+    "puntaje": 100,
+    "criterios_cumplidos": [
+     "c1"
+    ],
+    "criterios_fallidos": [],
+    "error": false,
+    "parseado": true
+   }
+  },
+  {
+   "ejercicio": {
+    "id": "E1",
+    "tipo": "completar",
+    "validacion": "exacta",
+    "solucion": "hola mundo",
+    "criterios": [
+     "c1"
+    ]
+   },
+   "respuesta": " hola mundo ",
+   "expect": {
+    "aprobado": true,
+    "puntaje": 100,
+    "criterios_cumplidos": [
+     "c1"
+    ],
+    "criterios_fallidos": [],
+    "error": false,
+    "parseado": true
+   }
+  },
+  {
+   "ejercicio": {
+    "id": "E1",
+    "tipo": "completar",
+    "validacion": "exacta",
+    "solucion": "hola mundo",
+    "criterios": [
+     "c1"
+    ]
+   },
+   "respuesta": "hola mundo!",
+   "expect": {
+    "aprobado": false,
+    "puntaje": 0,
+    "criterios_cumplidos": [],
+    "criterios_fallidos": [
+     "c1"
+    ],
+    "error": false,
+    "parseado": true
+   }
+  },
+  {
+   "ejercicio": {
+    "id": "E1",
+    "tipo": "completar",
+    "validacion": "exacta",
+    "solucion": "hola mundo",
+    "criterios": [
+     "c1"
+    ]
+   },
+   "respuesta": "chao",
+   "expect": {
+    "aprobado": false,
+    "puntaje": 0,
+    "criterios_cumplidos": [],
+    "criterios_fallidos": [
+     "c1"
+    ],
+    "error": false,
+    "parseado": true
+   }
+  },
+  {
+   "ejercicio": {
+    "id": "E1",
+    "tipo": "completar",
+    "validacion": "exacta",
+    "solucion": "hola mundo",
+    "criterios": [
+     "c1"
+    ]
+   },
+   "respuesta": "",
+   "expect": {
+    "aprobado": false,
+    "puntaje": 0,
+    "criterios_cumplidos": [],
+    "criterios_fallidos": [
+     "c1"
+    ],
+    "error": false,
+    "parseado": true
+   }
+  },
+  {
+   "ejercicio": {
+    "id": "E4",
+    "tipo": "completar",
+    "validacion": "exacta",
+    "solucion": "programación",
+    "criterios": []
+   },
+   "respuesta": "programacion",
+   "expect": {
+    "aprobado": true,
+    "puntaje": 100,
+    "criterios_cumplidos": [
+     "Coincidencia exacta"
+    ],
+    "criterios_fallidos": [],
+    "error": false,
+    "parseado": true
+   }
+  },
+  {
+   "ejercicio": {
+    "id": "E4",
+    "tipo": "completar",
+    "validacion": "exacta",
+    "solucion": "programación",
+    "criterios": []
+   },
+   "respuesta": "PROGRAMACIÓN",
+   "expect": {
+    "aprobado": true,
+    "puntaje": 100,
+    "criterios_cumplidos": [
+     "Coincidencia exacta"
+    ],
+    "criterios_fallidos": [],
+    "error": false,
+    "parseado": true
+   }
+  },
+  {
+   "ejercicio": {
+    "id": "E2",
+    "tipo": "completar",
+    "validacion": "exacta",
+    "solucion": "para|desde|hacer",
+    "criterios": []
+   },
+   "respuesta": "para i desde 1 hacer",
+   "expect": {
+    "aprobado": true,
+    "puntaje": 100,
+    "criterios_cumplidos": [
+     "Coincidencia exacta"
+    ],
+    "criterios_fallidos": [],
+    "error": false,
+    "parseado": true
+   }
+  },
+  {
+   "ejercicio": {
+    "id": "E2",
+    "tipo": "completar",
+    "validacion": "exacta",
+    "solucion": "para|desde|hacer",
+    "criterios": []
+   },
+   "respuesta": "desde hacer para",
+   "expect": {
+    "aprobado": true,
+    "puntaje": 100,
+    "criterios_cumplidos": [
+     "Coincidencia exacta"
+    ],
+    "criterios_fallidos": [],
+    "error": false,
+    "parseado": true
+   }
+  },
+  {
+   "ejercicio": {
+    "id": "E2",
+    "tipo": "completar",
+    "validacion": "exacta",
+    "solucion": "para|desde|hacer",
+    "criterios": []
+   },
+   "respuesta": "para x desde y hacer z",
+   "expect": {
+    "aprobado": true,
+    "puntaje": 100,
+    "criterios_cumplidos": [
+     "Coincidencia exacta"
+    ],
+    "criterios_fallidos": [],
+    "error": false,
+    "parseado": true
+   }
+  },
+  {
+   "ejercicio": {
+    "id": "E2",
+    "tipo": "completar",
+    "validacion": "exacta",
+    "solucion": "para|desde|hacer",
+    "criterios": []
+   },
+   "respuesta": "para desde",
+   "expect": {
+    "aprobado": false,
+    "puntaje": 0,
+    "criterios_cumplidos": [],
+    "criterios_fallidos": [
+     "Coincidencia exacta"
+    ],
+    "error": false,
+    "parseado": true
+   }
+  },
+  {
+   "ejercicio": {
+    "id": "E3",
+    "tipo": "opcion_multiple",
+    "validacion": "exacta",
+    "respuesta_correcta": "b",
+    "opciones": [
+     "a) primera",
+     "b) segunda",
+     "c) tercera"
+    ],
+    "criterios": [
+     "crit-om"
+    ]
+   },
+   "respuesta": "b",
+   "expect": {
+    "aprobado": true,
+    "puntaje": 100,
+    "criterios_cumplidos": [
+     "crit-om"
+    ],
+    "criterios_fallidos": [],
+    "error": false,
+    "parseado": true
+   }
+  },
+  {
+   "ejercicio": {
+    "id": "E3",
+    "tipo": "opcion_multiple",
+    "validacion": "exacta",
+    "respuesta_correcta": "b",
+    "opciones": [
+     "a) primera",
+     "b) segunda",
+     "c) tercera"
+    ],
+    "criterios": [
+     "crit-om"
+    ]
+   },
+   "respuesta": "B",
+   "expect": {
+    "aprobado": true,
+    "puntaje": 100,
+    "criterios_cumplidos": [
+     "crit-om"
+    ],
+    "criterios_fallidos": [],
+    "error": false,
+    "parseado": true
+   }
+  },
+  {
+   "ejercicio": {
+    "id": "E3",
+    "tipo": "opcion_multiple",
+    "validacion": "exacta",
+    "respuesta_correcta": "b",
+    "opciones": [
+     "a) primera",
+     "b) segunda",
+     "c) tercera"
+    ],
+    "criterios": [
+     "crit-om"
+    ]
+   },
+   "respuesta": "b)",
+   "expect": {
+    "aprobado": true,
+    "puntaje": 100,
+    "criterios_cumplidos": [
+     "crit-om"
+    ],
+    "criterios_fallidos": [],
+    "error": false,
+    "parseado": true
+   }
+  },
+  {
+   "ejercicio": {
+    "id": "E3",
+    "tipo": "opcion_multiple",
+    "validacion": "exacta",
+    "respuesta_correcta": "b",
+    "opciones": [
+     "a) primera",
+     "b) segunda",
+     "c) tercera"
+    ],
+    "criterios": [
+     "crit-om"
+    ]
+   },
+   "respuesta": "B)",
+   "expect": {
+    "aprobado": true,
+    "puntaje": 100,
+    "criterios_cumplidos": [
+     "crit-om"
+    ],
+    "criterios_fallidos": [],
+    "error": false,
+    "parseado": true
+   }
+  },
+  {
+   "ejercicio": {
+    "id": "E3",
+    "tipo": "opcion_multiple",
+    "validacion": "exacta",
+    "respuesta_correcta": "b",
+    "opciones": [
+     "a) primera",
+     "b) segunda",
+     "c) tercera"
+    ],
+    "criterios": [
+     "crit-om"
+    ]
+   },
+   "respuesta": "b) segunda",
+   "expect": {
+    "aprobado": true,
+    "puntaje": 100,
+    "criterios_cumplidos": [
+     "crit-om"
+    ],
+    "criterios_fallidos": [],
+    "error": false,
+    "parseado": true
+   }
+  },
+  {
+   "ejercicio": {
+    "id": "E3",
+    "tipo": "opcion_multiple",
+    "validacion": "exacta",
+    "respuesta_correcta": "b",
+    "opciones": [
+     "a) primera",
+     "b) segunda",
+     "c) tercera"
+    ],
+    "criterios": [
+     "crit-om"
+    ]
+   },
+   "respuesta": "segunda",
+   "expect": {
+    "aprobado": true,
+    "puntaje": 100,
+    "criterios_cumplidos": [
+     "crit-om"
+    ],
+    "criterios_fallidos": [],
+    "error": false,
+    "parseado": true
+   }
+  },
+  {
+   "ejercicio": {
+    "id": "E3",
+    "tipo": "opcion_multiple",
+    "validacion": "exacta",
+    "respuesta_correcta": "b",
+    "opciones": [
+     "a) primera",
+     "b) segunda",
+     "c) tercera"
+    ],
+    "criterios": [
+     "crit-om"
+    ]
+   },
+   "respuesta": "a",
+   "expect": {
+    "aprobado": false,
+    "puntaje": 0,
+    "criterios_cumplidos": [],
+    "criterios_fallidos": [
+     "crit-om"
+    ],
+    "error": false,
+    "parseado": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "domain": "state_schema",
+ "version": 1,
+ "cases": [
+  {
+   "nombre": "progreso_roundtrip",
+   "contenido": {
+    "cursos": {
+     "FPY1101": {
+      "ea_actual": "EA1",
+      "actividades": {
+       "EA1:act1": {
+        "resultado": "aprobado",
+        "pistas_usadas": 0,
+        "puntaje": 100,
+        "timestamp": "2026-01-01T10:00:00"
+       }
+      },
+      "dificultad": "normal"
+     }
+    }
+   },
+   "operacion": "guardar_progreso/cargar_progreso"
+  },
+  {
+   "nombre": "sesiones_ejemplo",
+   "contenido": [
+    {
+     "id": 1,
+     "estado": "activa",
+     "curso": "FPY1101",
+     "ea": "EA1",
+     "creada": "2026-01-01T10:00:00",
+     "turnos": []
+    }
+   ],
+   "operacion": "schema sessions.json"
+  },
+  {
+   "nombre": "historial_ejemplo",
+   "contenido": [
+    {
+     "timestamp": "2026-01-01T10:00:00",
+     "turns": [
+      {
+       "user": "qué es linux",
+       "assistant": "Un sistema operativo..."
+      }
+     ]
+    }
+   ],
+   "operacion": "schema history.json"
+  }
+ ]
+}

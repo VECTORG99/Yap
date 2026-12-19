@@ -1,0 +1,58 @@
+{
+ "domain": "i18n_aliases",
+ "version": 1,
+ "cases": [
+  {
+   "input": "es",
+   "expect": "es"
+  },
+  {
+   "input": "español",
+   "expect": "es"
+  },
+  {
+   "input": "espanol",
+   "expect": "es"
+  },
+  {
+   "input": "spanish",
+   "expect": "es"
+  },
+  {
+   "input": "EN",
+   "expect": "en"
+  },
+  {
+   "input": "english",
+   "expect": "en"
+  },
+  {
+   "input": "arn",
+   "expect": "arn"
+  },
+  {
+   "input": "mapudungun",
+   "expect": "arn"
+  },
+  {
+   "input": "wigkadungun",
+   "expect": "es"
+  },
+  {
+   "input": "fr",
+   "expect": null
+  },
+  {
+   "input": "",
+   "expect": null
+  },
+  {
+   "input": "  ",
+   "expect": null
+  },
+  {
+   "input": "MAPUZUNGUN",
+   "expect": "arn"
+  }
+ ]
+}

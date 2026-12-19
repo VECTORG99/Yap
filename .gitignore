@@ -19,3 +19,6 @@ resultado-*.txt
 # Paquetes Debian generados (#31)
 dist/
 *.deb
+
+# Binarios locales de llama.cpp (descarga/compile local, no versionar)
+bin/

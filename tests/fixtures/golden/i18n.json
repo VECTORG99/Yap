@@ -1,0 +1,108 @@
+{
+ "domain": "i18n",
+ "version": 1,
+ "cases": [
+  {
+   "lang": "es",
+   "key": "ui.goodbye",
+   "kwargs": {},
+   "expect": "Chao"
+  },
+  {
+   "lang": "es",
+   "key": "error.rate_limited",
+   "kwargs": {
+    "max": 30,
+    "segundos": 5
+   },
+   "expect": "[WARN] Demasiadas consultas seguidas (30 por minuto). Espera 5 s: el modelo corre en este equipo y un bucle lo deja sin CPU."
+  },
+  {
+   "lang": "es",
+   "key": "llm.summarize_prompt",
+   "kwargs": {
+    "query": "linux"
+   },
+   "expect": "Resume el siguiente contenido sobre 'linux':"
+  },
+  {
+   "lang": "es",
+   "key": "clave.que.no.existe",
+   "kwargs": {},
+   "expect": "clave.que.no.existe"
+  },
+  {
+   "lang": "en",
+   "key": "ui.goodbye",
+   "kwargs": {},
+   "expect": "Bye"
+  },
+  {
+   "lang": "en",
+   "key": "error.rate_limited",
+   "kwargs": {
+    "max": 30,
+    "segundos": 5
+   },
+   "expect": "[WARN] Too many queries in a row (30 per minute). Wait 5 s: the model runs on this machine and a loop starves its CPU."
+  },
+  {
+   "lang": "en",
+   "key": "llm.summarize_prompt",
+   "kwargs": {
+    "query": "linux"
+   },
+   "expect": "Summarize the following content about 'linux':"
+  },
+  {
+   "lang": "en",
+   "key": "clave.que.no.existe",
+   "kwargs": {},
+   "expect": "clave.que.no.existe"
+  },
+  {
+   "lang": "arn",
+   "key": "ui.goodbye",
+   "kwargs": {},
+   "expect": "Pewmayu"
+  },
+  {
+   "lang": "arn",
+   "key": "error.rate_limited",
+   "kwargs": {
+    "max": 30,
+    "segundos": 5
+   },
+   "expect": "[WARN] Demasiadas consultas seguidas (30 por minuto). Espera 5 s: el modelo corre en este equipo y un bucle lo deja sin CPU."
+  },
+  {
+   "lang": "arn",
+   "key": "llm.summarize_prompt",
+   "kwargs": {
+    "query": "linux"
+   },
+   "expect": "Pichi dungunge tüfa 'linux' mu:"
+  },
+  {
+   "lang": "arn",
+   "key": "clave.que.no.existe",
+   "kwargs": {},
+   "expect": "clave.que.no.existe"
+  },
+  {
+   "lang": "es",
+   "key": "llm.summarize_prompt",
+   "kwargs": {},
+   "expect": "Resume el siguiente contenido sobre '{query}':"
+  },
+  {
+   "lang": "es",
+   "key": "llm.summarize_prompt",
+   "kwargs": {
+    "query": "linux",
+    "extra_no_usada": "x"
+   },
+   "expect": "Resume el siguiente contenido sobre 'linux':"
+  }
+ ]
+}
