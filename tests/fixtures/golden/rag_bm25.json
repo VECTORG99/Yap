@@ -1,0 +1,80 @@
+{
+ "domain": "rag_bm25",
+ "version": 1,
+ "cases": [
+  {
+   "query": "ciclo mientras",
+   "results": [
+    {
+     "fuente": "doc1",
+     "score": 2.215543175
+    }
+   ]
+  },
+  {
+   "query": "algoritmo",
+   "results": [
+    {
+     "fuente": "doc2",
+     "score": 1.2534511388
+    }
+   ]
+  },
+  {
+   "query": "whitelist aplicaciones",
+   "results": [
+    {
+     "fuente": "doc3",
+     "score": 2.3522347848
+    }
+   ]
+  },
+  {
+   "query": "arreglos valores",
+   "results": [
+    {
+     "fuente": "doc4",
+     "score": 2.5921227515
+    }
+   ]
+  },
+  {
+   "query": "término inexistente xyz",
+   "results": []
+  },
+  {
+   "query": "ciclo",
+   "results": [
+    {
+     "fuente": "doc1",
+     "score": 1.1077715875
+    }
+   ]
+  },
+  {
+   "query": "",
+   "results": []
+  }
+ ],
+ "corpus": [
+  {
+   "text": "Los ciclos en PSeInt permiten repetir instrucciones. El ciclo mientras evalúa una condición antes de cada iteración.",
+   "fuente": "doc1"
+  },
+  {
+   "text": "Un algoritmo es una secuencia ordenada de pasos para resolver un problema computacional.",
+   "fuente": "doc2"
+  },
+  {
+   "text": "La whitelist de aplicaciones define qué programas puede abrir Yap en el equipo del estudiante.",
+   "fuente": "doc3"
+  },
+  {
+   "text": "Los arreglos almacenan múltiples valores del mismo tipo indexados por posición numérica.",
+   "fuente": "doc4"
+  }
+ ],
+ "k1": 1.5,
+ "b": 0.75,
+ "tolerancia_score": 1e-09
+}

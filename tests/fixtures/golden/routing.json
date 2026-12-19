@@ -1,0 +1,506 @@
+{
+ "domain": "routing",
+ "version": 1,
+ "cases": [
+  {
+   "input": "abre firefox",
+   "interactivo": false,
+   "expect": [
+    "open_app",
+    "firefox"
+   ]
+  },
+  {
+   "input": "abre firefox",
+   "interactivo": true,
+   "expect": [
+    "open_app",
+    "firefox"
+   ]
+  },
+  {
+   "input": "ABRE FIREFOX",
+   "interactivo": false,
+   "expect": [
+    "open_app",
+    "FIREFOX"
+   ]
+  },
+  {
+   "input": "ABRE FIREFOX",
+   "interactivo": true,
+   "expect": [
+    "open_app",
+    "FIREFOX"
+   ]
+  },
+  {
+   "input": "  abre   firefox  ",
+   "interactivo": false,
+   "expect": [
+    "open_app",
+    "firefox"
+   ]
+  },
+  {
+   "input": "  abre   firefox  ",
+   "interactivo": true,
+   "expect": [
+    "open_app",
+    "firefox"
+   ]
+  },
+  {
+   "input": "abrir editor",
+   "interactivo": false,
+   "expect": [
+    "open_app",
+    "editor"
+   ]
+  },
+  {
+   "input": "abrir editor",
+   "interactivo": true,
+   "expect": [
+    "open_app",
+    "editor"
+   ]
+  },
+  {
+   "input": "busca linus torvalds",
+   "interactivo": false,
+   "expect": [
+    "search",
+    "linus torvalds"
+   ]
+  },
+  {
+   "input": "busca linus torvalds",
+   "interactivo": true,
+   "expect": [
+    "search",
+    "linus torvalds"
+   ]
+  },
+  {
+   "input": "buscar en wikipedia debian",
+   "interactivo": false,
+   "expect": [
+    "search",
+    "en wikipedia debian"
+   ]
+  },
+  {
+   "input": "buscar en wikipedia debian",
+   "interactivo": true,
+   "expect": [
+    "search",
+    "en wikipedia debian"
+   ]
+  },
+  {
+   "input": "ejercicios",
+   "interactivo": false,
+   "expect": [
+    "ejercicios",
+    ""
+   ]
+  },
+  {
+   "input": "ejercicios",
+   "interactivo": true,
+   "expect": [
+    "ejercicios",
+    ""
+   ]
+  },
+  {
+   "input": "ejercicios lista",
+   "interactivo": false,
+   "expect": [
+    "ejercicios",
+    "lista"
+   ]
+  },
+  {
+   "input": "ejercicios lista",
+   "interactivo": true,
+   "expect": [
+    "ejercicios",
+    "lista"
+   ]
+  },
+  {
+   "input": "curso fpy1101",
+   "interactivo": false,
+   "expect": [
+    "curso",
+    "FPY1101"
+   ]
+  },
+  {
+   "input": "curso fpy1101",
+   "interactivo": true,
+   "expect": [
+    "curso",
+    "FPY1101"
+   ]
+  },
+  {
+   "input": "curso FPY1101:EA1",
+   "interactivo": false,
+   "expect": [
+    "curso",
+    "FPY1101:EA1"
+   ]
+  },
+  {
+   "input": "curso FPY1101:EA1",
+   "interactivo": true,
+   "expect": [
+    "curso",
+    "FPY1101:EA1"
+   ]
+  },
+  {
+   "input": "mi progreso",
+   "interactivo": false,
+   "expect": [
+    "progreso",
+    "progreso"
+   ]
+  },
+  {
+   "input": "mi progreso",
+   "interactivo": true,
+   "expect": [
+    "progreso",
+    "progreso"
+   ]
+  },
+  {
+   "input": "ayuda",
+   "interactivo": false,
+   "expect": [
+    "help",
+    "ayuda"
+   ]
+  },
+  {
+   "input": "ayuda",
+   "interactivo": true,
+   "expect": [
+    "help",
+    "ayuda"
+   ]
+  },
+  {
+   "input": "guia",
+   "interactivo": false,
+   "expect": [
+    "guia",
+    "guia"
+   ]
+  },
+  {
+   "input": "guia",
+   "interactivo": true,
+   "expect": [
+    "guia",
+    "guia"
+   ]
+  },
+  {
+   "input": "historial",
+   "interactivo": false,
+   "expect": [
+    "historial",
+    "historial"
+   ]
+  },
+  {
+   "input": "historial",
+   "interactivo": true,
+   "expect": [
+    "historial",
+    "historial"
+   ]
+  },
+  {
+   "input": "idioma",
+   "interactivo": false,
+   "expect": [
+    "idioma",
+    ""
+   ]
+  },
+  {
+   "input": "idioma",
+   "interactivo": true,
+   "expect": [
+    "idioma",
+    ""
+   ]
+  },
+  {
+   "input": "perfil",
+   "interactivo": false,
+   "expect": [
+    "perfil",
+    ""
+   ]
+  },
+  {
+   "input": "perfil",
+   "interactivo": true,
+   "expect": [
+    "perfil",
+    ""
+   ]
+  },
+  {
+   "input": "telemetria",
+   "interactivo": false,
+   "expect": [
+    "telemetria",
+    ""
+   ]
+  },
+  {
+   "input": "telemetria",
+   "interactivo": true,
+   "expect": [
+    "telemetria",
+    ""
+   ]
+  },
+  {
+   "input": "consumo",
+   "interactivo": false,
+   "expect": [
+    "consumo",
+    ""
+   ]
+  },
+  {
+   "input": "consumo",
+   "interactivo": true,
+   "expect": [
+    "consumo",
+    ""
+   ]
+  },
+  {
+   "input": "rag",
+   "interactivo": false,
+   "expect": [
+    "rag",
+    ""
+   ]
+  },
+  {
+   "input": "rag",
+   "interactivo": true,
+   "expect": [
+    "rag",
+    ""
+   ]
+  },
+  {
+   "input": "sesion",
+   "interactivo": false,
+   "expect": [
+    "sesion",
+    ""
+   ]
+  },
+  {
+   "input": "sesion",
+   "interactivo": true,
+   "expect": [
+    "sesion",
+    ""
+   ]
+  },
+  {
+   "input": "exportar",
+   "interactivo": false,
+   "expect": [
+    "exportar",
+    ""
+   ]
+  },
+  {
+   "input": "exportar",
+   "interactivo": true,
+   "expect": [
+    "exportar",
+    ""
+   ]
+  },
+  {
+   "input": "profesor",
+   "interactivo": false,
+   "expect": [
+    "profesor",
+    ""
+   ]
+  },
+  {
+   "input": "profesor",
+   "interactivo": true,
+   "expect": [
+    "profesor",
+    ""
+   ]
+  },
+  {
+   "input": "menu",
+   "interactivo": false,
+   "expect": [
+    "menu",
+    ""
+   ]
+  },
+  {
+   "input": "menu",
+   "interactivo": true,
+   "expect": [
+    "menu",
+    ""
+   ]
+  },
+  {
+   "input": "qué es linux",
+   "interactivo": false,
+   "expect": [
+    "query",
+    "qué es linux"
+   ]
+  },
+  {
+   "input": "qué es linux",
+   "interactivo": true,
+   "expect": [
+    "query_local",
+    "qué es linux"
+   ]
+  },
+  {
+   "input": "como hago un ciclo mientras",
+   "interactivo": false,
+   "expect": [
+    "query",
+    "como hago un ciclo mientras"
+   ]
+  },
+  {
+   "input": "como hago un ciclo mientras",
+   "interactivo": true,
+   "expect": [
+    "query_local",
+    "como hago un ciclo mientras"
+   ]
+  },
+  {
+   "input": "fetch https://es.wikipedia.org/wiki/Linux",
+   "interactivo": false,
+   "expect": [
+    "query",
+    "fetch https://es.wikipedia.org/wiki/Linux"
+   ]
+  },
+  {
+   "input": "fetch https://es.wikipedia.org/wiki/Linux",
+   "interactivo": true,
+   "expect": [
+    "query_local",
+    "fetch https://es.wikipedia.org/wiki/Linux"
+   ]
+  },
+  {
+   "input": "quiero aprender pseint",
+   "interactivo": false,
+   "expect": [
+    "introduccion_pseint",
+    "inicio"
+   ]
+  },
+  {
+   "input": "quiero aprender pseint",
+   "interactivo": true,
+   "expect": [
+    "introduccion_pseint",
+    "inicio"
+   ]
+  },
+  {
+   "input": "apparmor",
+   "interactivo": false,
+   "expect": [
+    "query",
+    "apparmor"
+   ]
+  },
+  {
+   "input": "apparmor",
+   "interactivo": true,
+   "expect": [
+    "query_local",
+    "apparmor"
+   ]
+  },
+  {
+   "input": "daemon",
+   "interactivo": false,
+   "expect": [
+    "daemon",
+    "daemon"
+   ]
+  },
+  {
+   "input": "daemon",
+   "interactivo": true,
+   "expect": [
+    "daemon",
+    "daemon"
+   ]
+  },
+  {
+   "input": "1",
+   "interactivo": true,
+   "expect": [
+    "menu_opcion",
+    "Escribe tu consulta tal cual y Yap te respondera."
+   ],
+   "contexto": "entrada_numerica_menu"
+  },
+  {
+   "input": "2",
+   "interactivo": true,
+   "expect": [
+    "menu_opcion",
+    "Escribe 'abre' y el nombre. Por ejemplo: abre firefox"
+   ],
+   "contexto": "entrada_numerica_menu"
+  },
+  {
+   "input": "99",
+   "interactivo": true,
+   "expect": [
+    "menu_opcion",
+    "[ERROR] Opcion 99 no existe. Elige 1-16."
+   ],
+   "contexto": "entrada_numerica_menu"
+  },
+  {
+   "input": "abc",
+   "interactivo": true,
+   "expect": [
+    "query_local",
+    "abc"
+   ],
+   "contexto": "entrada_numerica_menu"
+  }
+ ]
+}

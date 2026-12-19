@@ -1,0 +1,66 @@
+{
+ "domain": "whitelist_web_match",
+ "version": 1,
+ "cases": [
+  {
+   "url": "https://es.wikipedia.org/wiki/Linux",
+   "decision": "permitido_falla_en_red_controlada",
+   "detalle": "[ERROR] Error al obtener https://es.wikipedia.org/wiki/Linux: PROBE-SIN-RED"
+  },
+  {
+   "url": "https://www.es.wikipedia.org/wiki/Linux",
+   "decision": "permitido_falla_en_red_controlada",
+   "detalle": "[ERROR] Error al obtener https://www.es.wikipedia.org/wiki/Linux: PROBE-SIN-RED"
+  },
+  {
+   "url": "https://es.wikipedia.org.evil.com/x",
+   "decision": "bloqueado",
+   "detalle": "[ERROR] Dominio 'es.wikipedia.org.evil.com' bloqueado.\nDominios permitidos: es.wikipedia.org, www.example.com, educa.cl"
+  },
+  {
+   "url": "https://educa.cl/recurso",
+   "decision": "permitido_falla_en_red_controlada",
+   "detalle": "[ERROR] Error al obtener https://educa.cl/recurso: PROBE-SIN-RED"
+  },
+  {
+   "url": "https://www.EDUCA.cl/recurso",
+   "decision": "permitido_falla_en_red_controlada",
+   "detalle": "[ERROR] Error al obtener https://www.EDUCA.cl/recurso: PROBE-SIN-RED"
+  },
+  {
+   "url": "https://sub.educa.cl/recurso",
+   "decision": "permitido_falla_en_red_controlada",
+   "detalle": "[ERROR] Error al obtener https://sub.educa.cl/recurso: PROBE-SIN-RED"
+  },
+  {
+   "url": "https://example.com/x",
+   "decision": "bloqueado",
+   "detalle": "[ERROR] Dominio 'example.com' bloqueado.\nDominios permitidos: es.wikipedia.org, www.example.com, educa.cl"
+  },
+  {
+   "url": "https://www.example.com/x",
+   "decision": "bloqueado",
+   "detalle": "[ERROR] Dominio 'example.com' bloqueado.\nDominios permitidos: es.wikipedia.org, www.example.com, educa.cl"
+  },
+  {
+   "url": "file:///etc/passwd",
+   "decision": "bloqueado",
+   "detalle": "[ERROR] Scheme 'file' no permitido. Solo http/https."
+  },
+  {
+   "url": "javascript:alert(1)",
+   "decision": "bloqueado",
+   "detalle": "[ERROR] Scheme 'javascript' no permitido. Solo http/https."
+  },
+  {
+   "url": "ftp://es.wikipedia.org/x",
+   "decision": "bloqueado",
+   "detalle": "[ERROR] Scheme 'ftp' no permitido. Solo http/https."
+  }
+ ],
+ "whitelist_usada": [
+  "es.wikipedia.org",
+  "www.example.com",
+  "educa.cl"
+ ]
+}

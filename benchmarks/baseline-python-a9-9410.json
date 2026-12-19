@@ -1,0 +1,113 @@
+{
+  "kpi_version": 1,
+  "implementacion": "python-baseline",
+  "fecha": "2026-12-19 19:37:05",
+  "hardware": {
+    "cpu": "AMD A9-9410 RADEON R5, 5 COMPUTE CORES 2C+3G",
+    "nucleos": 2,
+    "ram_gb": 7.2,
+    "python": "3.15.2"
+  },
+  "resultados": {
+    "arranque_interprete_ms": 30.5,
+    "arranque_import_yap_ms": 202.2,
+    "rss_plano_control_mb": 23.0,
+    "rag": {
+      "build_ms": 0.64,
+      "query_ms_mediana": 0.126,
+      "documentos": 1
+    },
+    "inferencia_fria": {
+      "ms_pared": 18291.1,
+      "rss_pico_mb": 1344.2,
+      "expirado": false,
+      "load_ms": 1806.9,
+      "prompt_ms": 2828.4,
+      "prompt_tokens": 35,
+      "prompt_tps": 12.37,
+      "gen_ms": 13305.4,
+      "gen_tokens": 63,
+      "gen_tps": 4.73,
+      "ttft_ms_estimado": 4846.7
+    },
+    "inferencia_caliente": {
+      "corridas": 3,
+      "ttft_ms_mediana": 4594.6,
+      "gen_tps_mediana": 5.1,
+      "rss_pico_mb_max": 1344.3,
+      "detalle": [
+        {
+          "ms_pared": 16495.1,
+          "rss_pico_mb": 1344.3,
+          "expirado": false,
+          "load_ms": 1810.2,
+          "prompt_ms": 2738.6,
+          "prompt_tokens": 35,
+          "prompt_tps": 12.78,
+          "gen_ms": 11600.1,
+          "gen_tokens": 59,
+          "gen_tps": 5.09,
+          "ttft_ms_estimado": 4745.3
+        },
+        {
+          "ms_pared": 13795.7,
+          "rss_pico_mb": 1343.8,
+          "expirado": false,
+          "load_ms": 1748.3,
+          "prompt_ms": 2650.2,
+          "prompt_tokens": 35,
+          "prompt_tps": 13.21,
+          "gen_ms": 9026.1,
+          "gen_tokens": 46,
+          "gen_tps": 5.1,
+          "ttft_ms_estimado": 4594.6
+        },
+        {
+          "ms_pared": 17012.5,
+          "rss_pico_mb": 1344.3,
+          "expirado": false,
+          "load_ms": 1677.9,
+          "prompt_ms": 2652.2,
+          "prompt_tokens": 35,
+          "prompt_tps": 13.2,
+          "gen_ms": 12321.2,
+          "gen_tokens": 63,
+          "gen_tps": 5.11,
+          "ttft_ms_estimado": 4525.8
+        }
+      ]
+    },
+    "doble_carga": {
+      "cargas_de_modelo_por_input": 2,
+      "ms_carga_acumulada": 3449.2,
+      "clasificar": {
+        "ms_pared": 6624.0,
+        "rss_pico_mb": 1342.0,
+        "expirado": false,
+        "load_ms": 1742.5,
+        "prompt_ms": 1893.7,
+        "prompt_tokens": 23,
+        "prompt_tps": 12.15,
+        "gen_ms": 2697.4,
+        "gen_tokens": 14,
+        "gen_tps": 5.19,
+        "ttft_ms_estimado": 3828.9
+      },
+      "responder": {
+        "ms_pared": 16035.0,
+        "rss_pico_mb": 1343.9,
+        "expirado": false,
+        "load_ms": 1706.7,
+        "prompt_ms": 2648.5,
+        "prompt_tokens": 35,
+        "prompt_tps": 13.22,
+        "gen_ms": 11337.4,
+        "gen_tokens": 58,
+        "gen_tps": 5.12,
+        "ttft_ms_estimado": 4550.5
+      }
+    }
+  },
+  "llama_cpp": "version: 5097 (fe5b78c8)",
+  "modelo": "/home/diegohernandez/Yap/models/Llama-3.2-1B-Instruct-Q4_K_M.gguf"
+}

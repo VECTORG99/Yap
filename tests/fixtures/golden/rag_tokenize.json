@@ -1,0 +1,135 @@
+{
+ "domain": "rag_tokenize",
+ "version": 1,
+ "cases": [
+  {
+   "input": "Hola mundo",
+   "expect": [
+    "hola",
+    "mundo"
+   ]
+  },
+  {
+   "input": "¿Qué es un algoritmo?",
+   "expect": [
+    "que",
+    "es",
+    "un",
+    "algoritmo"
+   ]
+  },
+  {
+   "input": "programación orientada a objetos",
+   "expect": [
+    "programacion",
+    "orientada",
+    "a",
+    "objetos"
+   ]
+  },
+  {
+   "input": "El pingüino niño comió piña y frambuesa",
+   "expect": [
+    "el",
+    "pingüino",
+    "niño",
+    "comio",
+    "piña",
+    "y",
+    "frambuesa"
+   ]
+  },
+  {
+   "input": "ñandú übel AOI aeiou",
+   "expect": [
+    "ñandu",
+    "übel",
+    "aoi",
+    "aeiou"
+   ]
+  },
+  {
+   "input": "C++ y C# en 2024",
+   "expect": [
+    "c",
+    "y",
+    "c",
+    "en",
+    "2024"
+   ]
+  },
+  {
+   "input": "   espacios   múltiples\tY\ttabs",
+   "expect": [
+    "espacios",
+    "multiples",
+    "y",
+    "tabs"
+   ]
+  },
+  {
+   "input": "ÁÉÍÓÚ áéíóú",
+   "expect": [
+    "aeiou",
+    "aeiou"
+   ]
+  },
+  {
+   "input": "MAYÚSCULAS minúsculas MiXtO",
+   "expect": [
+    "mayusculas",
+    "minusculas",
+    "mixto"
+   ]
+  },
+  {
+   "input": "palabra-con-guion y_otra_con_underscore",
+   "expect": [
+    "palabra",
+    "con",
+    "guion"
+   ]
+  },
+  {
+   "input": "",
+   "expect": []
+  },
+  {
+   "input": "   ",
+   "expect": []
+  },
+  {
+   "input": "123 números 456",
+   "expect": [
+    "123",
+    "numeros",
+    "456"
+   ]
+  },
+  {
+   "input": "versión española acción corazón",
+   "expect": [
+    "version",
+    "española",
+    "accion",
+    "corazon"
+   ]
+  },
+  {
+   "input": "a",
+   "expect": [
+    "a"
+   ]
+  },
+  {
+   "input": "¿Cuántos dígitos tiene 3.14?",
+   "expect": [
+    "cuantos",
+    "digitos",
+    "tiene",
+    "3",
+    "14"
+   ]
+  }
+ ]
+}
